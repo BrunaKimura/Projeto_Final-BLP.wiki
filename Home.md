@@ -9,6 +9,11 @@ Cadastro:
    Local onde o usuário colocará: nome/login; senha; sexo; idade.
 
 Jogo:
-   Contém  
+   Conterá uma interface inicial, na qual aparecerá
+
+Loja:
+
+
+Estatística: 
 
 
