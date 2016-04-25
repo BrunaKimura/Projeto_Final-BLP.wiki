@@ -3,19 +3,20 @@ Welcome to the Projeto_Final-BLP wiki!
 **Jogo da memória ANIMAL.**
 
 Sobre o jogo: 
-   Jogo da memória interativo acoplado com sons e imagens engraçadas de animais, com fins estatísticos. Ao jogar o jogo da memória você conquistará moedas que posteriormente poderão ser trocadas por outros animais extras disponíveis em uma loja. Conforme se adquire os animais extras 
+   Jogo da memória interativo acoplado com sons e imagens engraçadas de animais, com fins estatísticos. O jogo será construído utilizando o Tkinter. Ao jogar o jogo da memória você conquistará moedas que posteriormente poderão ser trocadas por outros animais extras disponíveis em uma loja. Conforme se adquire os animais extras eles passam a participar do jogo da memória.
 
 Cadastro:
    Local onde o usuário colocará: nome/login; senha; sexo; idade.
 
 Jogo:
-   Conterá uma interface inicial, na qual aparecerá 
+   Conterá uma interface inicial 4x4, na qual aparecerá as cartas viradas contendo as imagens de 8 animais de forma aleatória. Ao clicar em um botão, ele virará contendo uma imagem de animal, e ao repetir essa ação, os dois botões serão comparados, sendo iguais, o jogo reproduzirá o som do animal encontrado e será retirado do tabuleiro, sendo diferentes elas voltam a posição inicial e começa uma próxima jogada. Conforme o jogador encontrar todos os pares, ele ganhará moedas, as quais poderão ser trocadas por um dos 4 (a princípio) animais extras que poderão aparecer no tabuleiro nas próximas partidas.
+   Ainda na interface inicial, haverá, além dos 16 botões do tabuleiro de jogo, um local no qual contará o total de moedas do usuário e um botão que o direciona para a loja de animais a serem comprados.
+   Conforme o usuário vai adquirindo os animais extras o preço dos próximos a serem comprados aumentará a fim de elevar o nível de dificuldade do jogo e torná-lo mais intenso.
 
 Loja:
-    ...
-
-
+   Na interface da loja, haverá os 4 animais extras com seus valores, e a quantidade de moeda que o usuário contém, além do botão que retorna o jogador ao jogo.  
 
 Estatística: 
+   Essa funcionalidade 
 
 
