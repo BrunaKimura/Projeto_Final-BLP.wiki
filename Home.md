@@ -24,4 +24,11 @@ Welcome to the Projeto_Final-BLP wiki!
 Para facilitar o entendimento das interfaces que deveriam ser criadas, foi feito o seguinte rascunho:
 ![](https://fbcdn-sphotos-d-a.akamaihd.net/hphotos-ak-xfl1/v/t34.0-12/13153458_830969133669856_245979205_n.jpg?oh=77982131631bb16a0ba0127ef16e2804&oe=572A711F&__gda__=1462405501_2a8822b054e2fe3cad18473f6bf15c3a)
 
+Interface do Jogo: https://scontent-gru2-1.xx.fbcdn.net/v/t34.0-12/13141126_608381609310268_996299997_n.png?oh=4b4a555cc3f1983bbea89a5cc0e9cb82&oe=573029E1
+
+Interface do Menu: https://scontent-gru2-1.xx.fbcdn.net/v/t34.0-12/13183018_608381599310269_596099817_n.png?oh=9040875751157d590c35e78172d2b286&oe=5731212E
+
+Interface da Loja: https://scontent-gru2-1.xx.fbcdn.net/v/t34.0-12/13140634_608381605976935_399483766_n.png?oh=969bad372175868f1b1f8f6bf27ccb44&oe=57303260
+
+Interface para Cadastrar:https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t34.0-12/13152651_608381602643602_1977799052_n.png?oh=7706d9551fbd99edb9144146deb50710&oe=5730FDED&__gda__=1462829501_d34f19c75c4bfc792a60a087a7b6f81c
 
