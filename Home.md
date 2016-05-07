@@ -34,5 +34,6 @@ Interface da Loja, na qual o jogador poderá adquirir seus animais extras:
  ![](https://scontent-gru2-1.xx.fbcdn.net/v/t34.0-12/13140634_608381605976935_399483766_n.png?oh=969bad372175868f1b1f8f6bf27ccb44&oe=57303260)
 
 Interface para o usuário se cadastrar:
+
 ![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t34.0-12/13152651_608381602643602_1977799052_n.png?oh=7706d9551fbd99edb9144146deb50710&oe=5730FDED&__gda__=1462829501_d34f19c75c4bfc792a60a087a7b6f81c)
 
