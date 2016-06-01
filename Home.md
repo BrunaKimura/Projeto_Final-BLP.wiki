@@ -46,14 +46,18 @@ Após todo período de desenvolvimento do projeto, nosso objetivo foi alcançado
 Interfaces finais:
 
 Menu:
+
 ![](https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xpa1/v/t34.0-12/13336210_618545401627222_2142340121_n.png?oh=d5357b2f4dcae38cba779816a70274d0&oe=57513AC0&__gda__=1464995936_64e3c6e7ec36e0b21b63aaaeee7d49d1)
 
 Cadastro:
+
 ![](https://scontent-grt2-1.xx.fbcdn.net/v/t34.0-12/13349068_618545468293882_1089402361_n.png?oh=f97805e57683b84011fcdb10b6bce7fb&oe=57512C69)
 
 Jogo:
+
 ![](https://fbcdn-photos-a-a.akamaihd.net/hphotos-ak-xaf1/v/t34.0-0/p206x206/13342356_618545424960553_2092873837_n.png?oh=cb55a25e0cb63587d921b91ae746adbf&oe=5751143B&__gda__=1464930060_ab243f298ec0838b99cfa3684b88ae32)
 
 Loja:
+
 ![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t34.0-12/13335305_618545444960551_1733576766_n.png?oh=75355f148b7ebcbac8db0cd457d841b1&oe=575210E7&__gda__=1464913655_aefa673c2120dc542fb723d52a50bc3d)
 
