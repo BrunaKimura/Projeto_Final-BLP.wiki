@@ -23,7 +23,7 @@ Welcome to the Projeto_Final-BLP wiki!
 
 Para facilitar o entendimento das interfaces que deveriam ser criadas, foi feito o seguinte rascunho:
 
-![](https://fbcdn-sphotos-d-a.akamaihd.net/hphotos-ak-xfl1/v/t34.0-12/13153458_830969133669856_245979205_n.jpg?oh=77982131631bb16a0ba0127ef16e2804&oe=572A711F&__gda__=1462405501_2a8822b054e2fe3cad18473f6bf15c3a)
+![](https://fbcdn-sphotos-c-a.akamaihd.net/hphotos-ak-xfl1/v/t34.0-12/13153458_830969133669856_245979205_n.jpg?oh=79dc989f808bcfe9345de4544260e5ae&oe=5751555F&__gda__=1464997501_729d61ebdf662f16e00d6d7c0ca8828d)
 
 Interface do Jogo, na qual o usuário realizará suas jogadas e poderá ter acesso a Loja no inicio do projeto:
 
