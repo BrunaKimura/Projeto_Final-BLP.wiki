@@ -25,19 +25,35 @@ Para facilitar o entendimento das interfaces que deveriam ser criadas, foi feito
 
 ![](https://fbcdn-sphotos-d-a.akamaihd.net/hphotos-ak-xfl1/v/t34.0-12/13153458_830969133669856_245979205_n.jpg?oh=77982131631bb16a0ba0127ef16e2804&oe=572A711F&__gda__=1462405501_2a8822b054e2fe3cad18473f6bf15c3a)
 
-Interface do Jogo, na qual o usuário realizará suas jogadas e poderá ter acesso a Loja:
+Interface do Jogo, na qual o usuário realizará suas jogadas e poderá ter acesso a Loja no inicio do projeto:
 
  ![](https://scontent-gru2-1.xx.fbcdn.net/v/t34.0-12/13141126_608381609310268_996299997_n.png?oh=4b4a555cc3f1983bbea89a5cc0e9cb82&oe=573029E1)
 
-Interface do Menu:
+Interface do Menu no inicio do projeto:
 
 ![](https://scontent-gru2-1.xx.fbcdn.net/v/t34.0-12/13183018_608381599310269_596099817_n.png?oh=9040875751157d590c35e78172d2b286&oe=5731212E)
 
-Interface da Loja, na qual o jogador poderá adquirir seus animais extras:
+Interface da Loja, na qual o jogador poderá adquirir seus animais extras no inicio do projeto:
 
 ![](https://scontent-gru2-1.xx.fbcdn.net/v/t34.0-12/13140634_608381605976935_399483766_n.png?oh=969bad372175868f1b1f8f6bf27ccb44&oe=57303260)
 
-Interface para o usuário se cadastrar:
+Interface para o usuário se cadastrar no inicio do projeto:
 
 ![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t34.0-12/13152651_608381602643602_1977799052_n.png?oh=7706d9551fbd99edb9144146deb50710&oe=5730FDED&__gda__=1462829501_d34f19c75c4bfc792a60a087a7b6f81c)
+
+Após todo período de desenvolvimento do projeto, nosso objetivo foi alcançado: entregar tudo que havíamos proposto no inicio do projeto.
+
+Interfaces finais:
+
+Menu:
+https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xpa1/v/t34.0-12/13336210_618545401627222_2142340121_n.png?oh=d5357b2f4dcae38cba779816a70274d0&oe=57513AC0&__gda__=1464995936_64e3c6e7ec36e0b21b63aaaeee7d49d1
+
+Cadastro:
+https://scontent-grt2-1.xx.fbcdn.net/v/t34.0-12/13349068_618545468293882_1089402361_n.png?oh=f97805e57683b84011fcdb10b6bce7fb&oe=57512C69
+
+Jogo:
+https://fbcdn-photos-a-a.akamaihd.net/hphotos-ak-xaf1/v/t34.0-0/p206x206/13342356_618545424960553_2092873837_n.png?oh=cb55a25e0cb63587d921b91ae746adbf&oe=5751143B&__gda__=1464930060_ab243f298ec0838b99cfa3684b88ae32
+
+Loja:
+https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t34.0-12/13335305_618545444960551_1733576766_n.png?oh=75355f148b7ebcbac8db0cd457d841b1&oe=575210E7&__gda__=1464913655_aefa673c2120dc542fb723d52a50bc3d
 
