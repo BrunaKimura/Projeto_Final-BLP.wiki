@@ -27,19 +27,19 @@ Para facilitar o entendimento das interfaces que deveriam ser criadas, foi feito
 
 Interface do Jogo, na qual o usuário realizará suas jogadas e poderá ter acesso a Loja no inicio do projeto:
 
- ![](https://scontent-gru2-1.xx.fbcdn.net/v/t34.0-12/13141126_608381609310268_996299997_n.png?oh=4b4a555cc3f1983bbea89a5cc0e9cb82&oe=573029E1)
+ ![](https://scontent-grt2-1.xx.fbcdn.net/v/t34.0-12/13141126_608381609310268_996299997_n.png?oh=e42c1ee9e3a84690c25ee07340cecf2d&oe=57511F61)
 
 Interface do Menu no inicio do projeto:
 
-![](https://scontent-gru2-1.xx.fbcdn.net/v/t34.0-12/13183018_608381599310269_596099817_n.png?oh=9040875751157d590c35e78172d2b286&oe=5731212E)
+![](https://scontent-grt2-1.xx.fbcdn.net/v/t34.0-12/13183018_608381599310269_596099817_n.png?oh=8ce212fea343ac89ca82a3c8ec1a9e09&oe=575216AE)
 
 Interface da Loja, na qual o jogador poderá adquirir seus animais extras no inicio do projeto:
 
-![](https://scontent-gru2-1.xx.fbcdn.net/v/t34.0-12/13140634_608381605976935_399483766_n.png?oh=969bad372175868f1b1f8f6bf27ccb44&oe=57303260)
+![](https://scontent-grt2-1.xx.fbcdn.net/v/t34.0-12/13140634_608381605976935_399483766_n.png?oh=6c908f4f61d40f19ea2e6a61d7d4dfbe&oe=575127E0)
 
 Interface para o usuário se cadastrar no inicio do projeto:
 
-![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t34.0-12/13152651_608381602643602_1977799052_n.png?oh=7706d9551fbd99edb9144146deb50710&oe=5730FDED&__gda__=1462829501_d34f19c75c4bfc792a60a087a7b6f81c)
+![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t34.0-12/13152651_608381602643602_1977799052_n.png?oh=71634185bd55d0dfb1e4d9206a84f17a&oe=57514AAD&__gda__=1464946301_c1ecd36bbd97396567853c79a876f8e6)
 
 Após todo período de desenvolvimento do projeto, nosso objetivo foi alcançado: entregar tudo que havíamos proposto no inicio do projeto.
 
