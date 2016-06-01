@@ -18,7 +18,7 @@ Welcome to the Projeto_Final-BLP wiki!
    Na interface da loja, haverá os 4 animais extras com seus valores, a quantidade de moeda que o usuário contém, além do botão que retorna o jogador ao jogo.  
 
 **Estatística:** 
-   A estatística por trás do jogo será: o animal mais comprado na primeira compra; o animal mais comprado; o animal mais preferido de acordo com o sexo. 
+   A estatística por trás do jogo será: o animal mais comprado de acordo com o sexo do usuário.
 
 
 Para facilitar o entendimento das interfaces que deveriam ser criadas, foi feito o seguinte rascunho:
